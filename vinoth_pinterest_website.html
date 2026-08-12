@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vinoth — Pinterest</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,Arial,sans-serif;background:#0b0b0d;color:#fff;line-height:1.5}
+a{text-decoration:none;color:inherit}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;position:sticky;top:0;background:rgba(11,11,13,.88);backdrop-filter:blur(14px);z-index:10;border-bottom:1px solid #222}
+.logo{font-size:24px;font-weight:800;letter-spacing:2px}
+.logo span{color:#ff365d}
+.navlinks{display:flex;gap:28px;color:#bbb;font-size:14px}
+.navlinks a:hover{color:#fff}
+.hero{min-height:72vh;display:flex;align-items:center;padding:70px 7%;background:radial-gradient(circle at 75% 35%,#431326 0,#151017 28%,#0b0b0d 65%)}
+.hero-content{max-width:760px}
+.tag{display:inline-block;padding:8px 14px;border:1px solid #383038;border-radius:30px;color:#ff7891;font-size:13px;margin-bottom:22px}
+h1{font-size:clamp(48px,8vw,92px);line-height:.95;letter-spacing:-4px;margin-bottom:24px}
+h1 span{color:#ff365d}
+.hero p{max-width:620px;color:#aaa;font-size:18px;margin-bottom:32px}
+.buttons{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:14px 22px;border-radius:12px;font-weight:700;display:inline-block}
+.primary{background:#ff365d;color:white}
+.secondary{border:1px solid #3a3a40;color:#ddd}
+.section{padding:85px 7%}
+.section h2{font-size:38px;margin-bottom:10px}
+.sub{color:#888;margin-bottom:35px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{min-height:230px;border-radius:20px;padding:28px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid #29292d;overflow:hidden;position:relative;background:linear-gradient(145deg,#1d1d22,#111114)}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(255,54,93,.35),transparent 45%)}
+.card>*{position:relative}
+.card h3{font-size:24px;margin-bottom:6px}.card p{color:#999;font-size:14px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about-box{padding:35px;border:1px solid #29292d;border-radius:22px;background:#111114}
+.about-box p{color:#aaa;margin-top:12px}
+footer{padding:35px 7%;border-top:1px solid #222;color:#777;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){.navlinks{display:none}.grid,.about{grid-template-columns:1fr}h1{letter-spacing:-2px}.hero{min-height:78vh}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">V<span>I</span>NOTH</div>
+  <div class="navlinks">
+    <a href="#boards">Boards</a>
+    <a href="#about">About</a>
+    <a href="#follow">Pinterest</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="tag">MY PINTEREST SPACE</div>
+    <h1>Ideas.<br><span>Inspiration.</span><br>My Style.</h1>
+    <p>A personal collection of creative ideas, designs, fashion, technology, wallpapers and things that inspire me.</p>
+    <div class="buttons">
+      <!-- Replace YOUR_PINTEREST_USERNAME with your real username -->
+      <a class="btn primary" href="https://www.pinterest.com/YOUR_PINTEREST_USERNAME/" target="_blank">Visit My Pinterest ↗</a>
+      <a class="btn secondary" href="#boards">Explore Boards ↓</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="boards">
+  <h2>Featured Boards</h2>
+  <p class="sub">My favourite collections</p>
+  <div class="grid">
+    <div class="card"><h3>Wallpaper</h3><p>Unique wallpapers & visual inspiration</p></div>
+    <div class="card"><h3>Cars</h3><p>Supercars, futuristic designs & automotive style</p></div>
+    <div class="card"><h3>Fashion</h3><p>Streetwear, outfits & premium style</p></div>
+    <div class="card"><h3>Technology</h3><p>Innovation, gadgets & futuristic ideas</p></div>
+    <div class="card"><h3>Design</h3><p>Logos, graphics & creative concepts</p></div>
+    <div class="card"><h3>Dream Life</h3><p>Places, lifestyle & future goals</p></div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="about">
+    <div>
+      <h2>About Vinoth</h2>
+      <p class="sub">Creative mind • Visual explorer • Idea collector</p>
+    </div>
+    <div class="about-box">
+      <h3>Welcome to my space.</h3>
+      <p>This website is a simple home for my Pinterest profile and the ideas I collect. Follow along for new inspiration and visual collections.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="follow">
+  <div class="about-box" style="text-align:center">
+    <h2>Follow My Pinterest</h2>
+    <p class="sub">See all my latest pins and boards.</p>
+    <a class="btn primary" href="https://www.pinterest.com/YOUR_PINTEREST_USERNAME/" target="_blank">Open Pinterest Profile ↗</a>
+  </div>
+</section>
+
+<footer>
+  <div>© 2026 Vinoth</div>
+  <div>Made for Pinterest • Personal Website</div>
+</footer>
+
+</body>
+</html>
